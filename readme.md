@@ -34,7 +34,7 @@ Answer is shown and saved in session state
 
 - [Streamlit](https://streamlit.io/): web UI
 - [LangChain](https://python.langchain.com/): prompt and chain handling
-- [Google Gemini](https://ai.google.dev/) (`gemini-2.5-flash`): language model
+- [Google Gemini](https://ai.google.dev/) (`gemini-3.5-flash`): language model
 - [pypdf](https://pypi.org/project/pypdf/): PDF text extraction
 - python-dotenv: loading the API key from `.env`
 
